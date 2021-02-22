@@ -73,3 +73,19 @@ the functions are used to make the steam client do things e.g. open a game, buy 
 35. opensteamourl($urli) opens a url in the steam browser 
 
 36. opensteamoeurl($urli) opens url outside of something.
+
+37. opensteampaypal() stops paypal.
+
+38. opensteamprl($id) preload something.
+
+39. opensteampub($name) opens a list of games published by that publisher.
+
+40. opensteampur($id) buy something.
+
+41. opensteampurs($id) buy a subscription.
+
+42. opensteamruns($id) run game in safe mode
+
+43. opensteamrunid($id) same as 1
+
+44. opensteamsett($command) opens steam settings
