@@ -1,0 +1,31 @@
+more info about the code can be found on https://developer.valvesoftware.com/wiki/Steam_browser_protocol
+
+the functions are used to make the steam client do things e.g. open a game, buy a game
+
+1. opensteamgame($appid, $args) is used to open steam games. put the game id into the first argument and the command line parameters
+
+2. opensteamnong() opens add non steam game
+
+3. opensteam2server($serverip, $port) allows the use of custom matchmaking like faceit for 
+
+4. opensteamad($appid) Opens the store to an application's page.
+
+5. opensteamnews($appid) Opens up the news page for an app.
+
+6. opensteambackup($appid) Opens up the Backup Wizard.
+
+7. opensteammedia() does something.
+
+8. opensteamreqs($appid) does not work.
+
+9. opensteamdefrag($appid) Defragments files of the application.
+
+10. exitsteam() exits steam.
+
+11. opensteamfri() opens the friends list.
+
+12. opensteamadd($id) adds player to friends list.
+
+13. opensteamfrifri($id) Shows list of users with whom you recently played.
+
+14. 
