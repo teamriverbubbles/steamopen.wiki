@@ -60,4 +60,16 @@ the functions are used to make the steam client do things e.g. open a game, buy 
 
 29. opensteamhp($id) open hardware promo
 
-30.  
+30.  opensteamin($id) install game on users computer
+
+31.  opensteamina($id) install a addon on to the users computer.
+
+32. opensteammp($command) does something with the music player
+
+33. opensteamnav($command) open steam page in the background.
+
+34. opensteamop($command) open site page in the foreground.
+
+35. opensteamourl($urli) opens a url in the steam browser 
+
+36. opensteamoeurl($urli) opens url outside of something.
