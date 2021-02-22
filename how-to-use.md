@@ -89,3 +89,19 @@ the functions are used to make the steam client do things e.g. open a game, buy 
 43. opensteamrunid($id) same as 1
 
 44. opensteamsett($command) opens steam settings
+
+45. opensteamsstr() stops streaming.
+
+46. opensteamstore($id) opens to a games store page.
+
+47. opensteamsupport($params) open steam support.
+
+48. opensteamsurvey($id) takes a survey.
+
+49. opensteamuin($id) uninstalls a game.
+
+50. opensteamuf() updates controllers Firmware
+
+51. opensteamun($id) updates news.
+
+52. opensteamval($id) validates game files 
