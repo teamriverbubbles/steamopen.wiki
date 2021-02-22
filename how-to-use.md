@@ -28,4 +28,36 @@ the functions are used to make the steam client do things e.g. open a game, buy 
 
 13. opensteamfrifri($id) Shows list of users with whom you recently played.
 
-14. 
+14. opensteamjchat($id) joins a chat group.
+
+15. opensteammessage($id) Send a message.
+
+16. opensteamplayers() Showss recent players you've played with.
+
+17. opensteamso() Toggle offline friends from friends list.
+
+18. opensteamss() Toggle avatars in friends list.
+
+19. opensteamsbn() Sorts friends list by name.
+
+20. opensteamsa() set you as away
+
+21. opensteamsb() sets you as busy
+
+22. opensteamsi() set you as invisible
+
+23. opensteamst() set you status for looking for trade.
+
+24. opensteamsp() set your status to playing a game
+
+25. opensteamsof() set your status to offline
+
+26. opensteamson() sets your status to online.
+
+27. opensteamfc() resets your configs.
+
+28. opensteamgp() open guestpasses.
+
+29. opensteamhp($id) open hardware promo
+
+30.  
