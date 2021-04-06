@@ -65,10 +65,54 @@ the functions are used to make the steam client do things e.g. open a game, buy 
 31.  opensteamina($id) install a addon on to the users computer.
 
 32. opensteammp($command) does something with the music player
+commands:
+    play
+    pause
+    toggleplaypause
+    playprevious
+    playnext
+    togglemute
+    increasevolume
+    decreasevolume
+    toggleplayingrepeatstatus
+    toggleplayingshuffled
 
 33. opensteamnav($command) open steam page in the background.
+commands:
+downloads
+games
+games/details
+games/details/<id>
+games/grid
+games/list
+library/collection/hidden
+media
+music
+tools
 
 34. opensteamop($command) open site page in the foreground.
+commands:
+activateproduct
+bigpicture
+console
+downloads
+friends
+games
+games/details
+games/grid
+games/list
+largegameslist
+minigameslist
+main
+music
+musicplayer
+mymedia
+news
+registerproduct
+tools
+screenshots
+servers
+settings
 
 35. opensteamourl($urli) opens a url in the steam browser 
 
